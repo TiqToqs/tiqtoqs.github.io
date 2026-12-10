@@ -21,6 +21,8 @@ atom_feed:
 
 # ---- Build ----
 markdown: kramdown
+kramdown:
+  math_engine: mathjax
 sass:
   style: compressed
 exclude:
