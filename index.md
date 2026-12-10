@@ -8,3 +8,5 @@ header:
   overlay_image: /assets/images/toulouse.jpg
   overlay_filter: 0.3 # darkens the image so the logo stays readable
 ---
+
+# Reading Circle: The Matrix Multiplication Exponent, and Euclidian Geometry in the Strassen Spectrum
