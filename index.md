@@ -11,6 +11,6 @@ header:
 
 ## Reading circle
 
-TiqToqs hosts a reading circle on *The Matrix Multiplication Exponent and Euclidean Geometry in the Strassen Spectrum*. Together we work through the material and discuss it as a group.
+The TiqToqs group hosts a reading circle on *The Matrix Multiplication Exponent and Euclidean Geometry in the Strassen Spectrum*. Starting with fundamental results about the Strassen spectrum, we will work our way up to the recent results published by OpenAI, including the proof that $\omega = 9/4$.
 
-[Go to the reading circle](/strassen-spectrum/){: .btn .btn--primary .btn--large}
+[More Info](/strassen-spectrum/){: .btn .btn--primary .btn--large}

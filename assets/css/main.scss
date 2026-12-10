@@ -8,7 +8,7 @@ search: false
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
-// Home page: the header image fills the space between the top bar and footer
+// Home page: the header image fills the space above the intro text and footer
 .landing {
   .initial-content {
     display: flex;
@@ -48,7 +48,24 @@ search: false
     text-align: center;
   }
 
+  // No top bar: the logo on the header image already names the site
+  .masthead {
+    display: none;
+  }
+
+  // Compact footer
   .page__footer {
     margin-top: 0;
+
+    footer {
+      margin-top: 0;
+      margin-bottom: 0;
+      padding-top: 0.75em;
+      padding-bottom: 0.75em;
+    }
+  }
+
+  .page__footer-copyright {
+    font-size: 0.65em;
   }
 }
