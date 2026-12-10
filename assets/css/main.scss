@@ -27,8 +27,16 @@ search: false
       width: 100%;
     }
 
+    // Show the logo in place of the title text (the text stays for screen readers)
     .page__title {
-      margin: 0;
+      width: min(90%, 900px);
+      aspect-ratio: 1354 / 535;
+      margin: 0 auto;
+      background: url("{{ '/assets/images/logo.png' | relative_url }}") center / contain no-repeat;
+      overflow: hidden;
+      color: transparent;
+      text-shadow: none;
+      font-size: 0;
     }
   }
 

@@ -11,7 +11,8 @@ The blog at `/strassen-spectrum/` lives in its own `strassen-spectrum` repositor
 ## Edit
 
 - Title: `title` in `_config.yml`
-- Header image: replace `assets/images/header.jpg`
+- Header background: replace `assets/images/toulouse.jpg`
+- Header logo (shown in place of the title): replace `assets/images/logo.png` (transparent PNG)
 
 ## Preview locally
 
