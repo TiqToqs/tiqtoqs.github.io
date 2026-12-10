@@ -40,8 +40,12 @@ search: false
     }
   }
 
-  #main {
-    display: none;
+  // Intro text under the header
+  #main .splash {
+    max-width: 42em;
+    margin: 0 auto;
+    padding: 2em 1em;
+    text-align: center;
   }
 
   .page__footer {
