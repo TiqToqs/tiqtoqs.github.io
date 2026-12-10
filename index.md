@@ -1,9 +1,11 @@
 ---
 layout: splash
 classes: landing
-# The title on the image is `title` from _config.yml.
-# To use different text here, add a `title:` line.
-# The title is drawn as the logo (assets/images/logo.png), see assets/css/main.scss.
+# Without a title here, GitHub Pages would take the first heading ("Reading Circle")
+# as the page title, and the browser tab would read "Reading Circle - TiqToqs".
+# Matching the site title gives just "TiqToqs".
+# On the page the title is drawn as the logo (assets/images/logo.png), see assets/css/main.scss.
+title: "TiqToqs"
 header:
   overlay_image: /assets/images/toulouse.jpg
   overlay_filter: 0.3 # darkens the image so the logo stays readable
