@@ -1,0 +1,42 @@
+---
+# The dashes are required so Jekyll processes this file
+search: false
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // main partials
+
+// Home page: the header image fills the space between the top bar and footer
+.landing {
+  .initial-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .page__hero--overlay {
+    display: flex;
+    flex: 1 0 auto;
+    align-items: center;
+    min-height: 60vh;
+    margin-bottom: 0;
+    text-align: center;
+
+    .wrapper {
+      width: 100%;
+    }
+
+    .page__title {
+      margin: 0;
+    }
+  }
+
+  #main {
+    display: none;
+  }
+
+  .page__footer {
+    margin-top: 0;
+  }
+}

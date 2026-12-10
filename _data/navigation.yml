@@ -1,0 +1,4 @@
+main:
+  # Served from the separate strassen-spectrum repo
+  - title: "Strassen Spectrum"
+    url: /strassen-spectrum/
